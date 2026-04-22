@@ -1,0 +1,18 @@
+select s.class_schedule_id as 'ClassCode',s.subject_code as 'Subject' , 
+  max(case when rownum = 1 then s.grades end) Grade1,
+  max(case when rownum = 2 then s.grades end) Grade2,
+  max(case when rownum = 3 then s.grades end) Grade3,
+  max(case when rownum = 4 then s.grades end) Grade4
+from
+(
+  select class_schedule_id,
+    grades,
+    @row:=if(@prev=class_schedule_id, @row,0) + 1 as rownum,
+    @prev:=class_schedule_id 
+  from tbl_inv_grades, (SELECT @row:=0, @prev:=null) r
+  where tbl_inv_grades.student_id = 2000704
+  order by class_schedule_id, grades
+) s, tbl_inv_grades sg, tbl_class_schedule cs, tbl_subject s
+where s.class_schedule_id = cs.class_schedule_id and s.subject_id = cs.cssubject_id
+group by s.class_schedule_id
+order by s.class_schedule_id, s.grades

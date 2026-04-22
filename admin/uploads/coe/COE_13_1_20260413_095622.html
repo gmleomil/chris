@@ -1,0 +1,214 @@
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\hris\admin\includes\session.php</b> on line <b>2</b><br />
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Certificate of Employment</title>
+
+<style>
+@media print {
+  @page { margin: 12mm 15mm; } /* LESS margin */
+}
+
+body{
+  margin:0;
+  background:#fff;
+  font-family: "Times New Roman", Times, serif;
+  color:#000;
+}
+
+.paper{
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0 auto;
+  padding: 10mm 15mm 15mm 15mm; /* Reduced top padding */
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* HEADER */
+.header-wrap{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom: 4mm;
+}
+
+.header-left{
+  display:flex;
+  align-items:center;   /* keeps everything aligned vertically */
+  gap:10px;
+}
+
+/* HR LOGO (BIGGER) */
+.logo-small{
+  width: 34mm;   /* Increased size */
+  height: auto;
+}
+
+/* SCHOOL SEAL (slightly smaller for balance) */
+.logo-seal{
+  width: 28mm;
+  height: auto;
+}
+
+.brand-text{
+  line-height:1.1;
+}
+
+.brand-main{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 26px;
+  font-weight: 900;
+  color: #000; /* BLACK now */
+  letter-spacing: 1px;
+}
+
+.brand-sub{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.brand-office{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.header-right{
+  text-align:right;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  line-height:1.35;
+}
+
+.header-line{
+  border-bottom: 1px solid #000;
+  margin: 3mm 0 10mm 0;
+}
+
+/* CONTENT */
+.title{
+  text-align:center;
+  font-size: 26px;
+  font-weight: 900;
+  margin-bottom: 5mm;
+}
+
+.subtitle{
+  text-align:center;
+  font-size: 15px;
+  margin-bottom: 10mm;
+}
+
+.empname{
+  text-align:center;
+  font-size: 20px;
+  font-weight: 900;
+  text-transform: uppercase;
+  text-decoration: underline;
+  margin-bottom: 12mm;
+}
+
+.p{
+  font-size: 17px;
+  line-height: 2;
+  text-align: justify;
+  text-indent: 15mm;
+  margin-bottom: 6mm;
+}
+
+.signature{
+  margin-top: 30mm;
+  text-align:center;
+}
+
+.sign-name{
+  font-size: 17px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.sign-title{
+  font-size: 14px;
+  margin-top: 2mm;
+}
+
+.bottom-note{
+  position:absolute;
+  left: 15mm;
+  bottom: 10mm;
+  font-size: 11px;
+  font-style: italic;
+}
+</style>
+</head>
+
+<body>
+
+<div class="paper">
+
+  <div class="header-wrap">
+    <div class="header-left">
+      <img src="hrlogo.png" class="logo-small" alt="HR Logo">
+      <img src="ggggg.png" class="logo-seal" alt="School Seal">
+
+      <div class="brand-text">
+        <div class="brand-main">CRONASIA</div>
+        <div class="brand-sub">Foundation College, Inc.</div>
+        <div class="brand-office">Human Resource Development Office</div>
+      </div>
+    </div>
+
+    <div class="header-right">
+      www.cronasia.com<br>
+      hr@cronasia.com<br>
+      Andres-Dizon Bldg., Pioneer Avenue,<br>
+      General Santos City, Philippines
+    </div>
+  </div>
+
+  <div class="header-line"></div>
+
+  <div class="title">CERTIFICATE OF EMPLOYMENT</div>
+  <div class="subtitle">This is to certify that</div>
+
+  <div class="empname">GREMAR CAMPILAN</div>
+
+  <p class="p">
+    Is full-time employee of Cronasia Foundation College, Inc.,
+    Pioneer Avenue, General Santos City, from July 03, 2023 up to April 13, 2026.
+  </p>
+
+  <p class="p">
+    Designation/Assignment: <b>MIS STAFF/Instructor</b>.
+  </p>
+
+  <p class="p">
+    This certification is issued to GREMAR CAMPILAN upon his request
+    and for whatever legal purpose(s) it may serve him best.
+  </p>
+
+  <p class="p">
+    Given this 13th day of April 2026 at Cronasia Foundation College, Inc.,
+    General Santos City, Philippines.
+  </p>
+
+  <div class="signature">
+    <div class="sign-name">FREDEN S. DE VERA, MBM, CHRA</div>
+    <div class="sign-title">HR DIRECTOR</div>
+  </div>
+
+  <div class="bottom-note">Not valid without school seal</div>
+
+</div>
+
+<script>
+window.addEventListener('load', function(){ window.print(); });
+</script>
+
+</body>
+</html>

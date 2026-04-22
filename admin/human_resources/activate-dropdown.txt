@@ -1,0 +1,4 @@
+    // higlights active module
+    $('#documents-dropDown').removeClass('collapsed');
+    $('#documents-dropDown').attr('aria-expanded', true);
+    $('#collapseDocuments').addClass('show');
