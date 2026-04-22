@@ -1,0 +1,23 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Environment / config
+.env
+
+# Uploads (VERY IMPORTANT for HRIS)
+admin/uploads/
+uploads/
+
+# Database backups
+*.sql
+
+# Sensitive config (IMPORTANT)
+includes/conn.php
